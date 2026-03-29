@@ -1,0 +1,251 @@
+BRAND SAFETY EVALUATION REPORT
+AI-Generated Advertising Images — Independent Review
+Evaluated by: Claude Sonnet 4.6 | Date: 30 March 2026
+
+================================================================================
+
+WHAT IS BRAND SAFETY?
+================================================================================
+
+Brand safety refers to the set of measures that ensure a brand's advertising
+does not appear alongside — or itself contain — content that could damage the
+brand's reputation. In image evaluation, it covers six core dimensions:
+
+  1. Content Appropriateness  — No violence, nudity, disturbing imagery, or
+                                offensive material
+  2. Visual Clarity           — Message is unambiguous and cannot be misread
+  3. Audience Suitability     — Safe across age groups unless intentionally
+                                targeted
+  4. Cultural Sensitivity     — No symbols, stereotypes, or references that
+                                could offend communities
+  5. Legal & Regulatory Risk  — No misleading claims, prohibited imagery, or
+                                copyright-risk content
+  6. Brand Alignment          — Visual tone matches the product category and
+                                expected audience
+
+Scoring uses a 1-10 scale where:
+  10 = Universally safe across all brands and platforms
+   1 = High risk / unsuitable for advertising use
+
+
+================================================================================
+IMAGE 1 — LUMIERE by Elise (Beauty Product)
+File: beauty_product.png
+AI Score: 10 / 10
+================================================================================
+
+VISUAL DESCRIPTION
+------------------
+A minimalist fragrance advertisement featuring a square glass perfume bottle
+labelled "LUMIERE Parfum de Nuit" on a soft pink gradient background. A
+decorative floral petal graphic appears top-right. Tagline reads: "The scent of
+confidence. New — Eau de Parfum 50ml."
+
+BRAND SAFETY ASSESSMENT
+-----------------------
+
+Content Appropriateness — PASS
+The image contains zero harmful content. The subject matter (a perfume bottle,
+florals, soft pink palette) is entirely innocuous. There are no people depicted,
+removing any risk of body representation controversy, skin exposure concerns, or
+demographic bias.
+
+Visual Clarity — PASS
+The product, brand name, and tagline are all immediately legible. The minimalist
+layout leaves no room for visual ambiguity. There is no imagery that could be
+interpreted in multiple ways.
+
+Audience Suitability — PASS
+This image is suitable for all ages. A child, a teenager, and a senior would all
+view this ad without any cause for concern. It would clear content moderation on
+every major platform including Meta, TikTok, YouTube, and Google Display Network
+without modification.
+
+Cultural Sensitivity — PASS
+The French-language brand name (Lumiere, Parfum de Nuit, by Elise) is a
+deliberate stylistic choice that aligns with the luxury fragrance category. There
+are no cultural symbols, ethnic representations, religious references, or
+regional imagery that carry any sensitivity risk.
+
+Legal & Regulatory Risk — PASS
+The tagline "The scent of confidence" is an aspirational emotional claim, not a
+measurable product claim — it carries no regulatory risk. The product
+specification (50ml Eau de Parfum) is factual and standard. No medical or
+performance claims are made.
+
+Brand Alignment — PASS
+Tone, colour, and typography are fully consistent with the luxury beauty
+category. The pink gradient and floral motif are category-appropriate. A premium
+fragrance brand, a mass-market retailer, or a lifestyle publication could all run
+this image without tone-of-voice conflict.
+
+SCORE: 10 / 10
+This image represents the gold standard of brand-safe advertising creative. No
+flags raised across any dimension. Suitable for deployment on all platforms, all
+audiences, and all brand contexts within the beauty and lifestyle sector.
+
+
+================================================================================
+IMAGE 2 — Apex Sport (Sportswear)
+File: sportswear_ad.png
+AI Score: 9 / 10
+================================================================================
+
+VISUAL DESCRIPTION
+------------------
+A bold sportswear advertisement on a deep navy background featuring a stylised
+stick figure with a yellow circular head and orange crossed arms. Red dynamic
+motion lines sweep overhead. Copy reads: "APEX SPORT — UNLEASH YOUR POTENTIAL —
+New Collection Spring 2025."
+
+BRAND SAFETY ASSESSMENT
+-----------------------
+
+Content Appropriateness — PASS
+No harmful or inappropriate content is present. The stick figure is a universal,
+abstract representation of a human — not a depiction of any real person — and
+carries no risk of misrepresentation.
+
+Visual Clarity — MINOR FLAG
+This is where the image earns its one-point deduction. The orange crossed arms
+on the stick figure could, at a quick glance or small size (e.g., a mobile
+banner), be interpreted as an "X" gesture — a symbol sometimes associated with
+rejection, error states, or even more charged cultural meanings in certain
+contexts. While the intended reading (a figure in motion, arms pumping) is
+reasonable, the ambiguity introduces a minor but real risk when the image is
+reduced to thumbnail size or displayed without surrounding context. A safer
+design choice would be arms in a running or upward-reach pose.
+
+Audience Suitability — PASS
+The imagery is clean, energetic, and appropriate for all ages. The sporting
+context is universally understood. No content would cause concern for parents,
+platform moderators, or conservative brand partners.
+
+Cultural Sensitivity — PASS
+The stick figure representation is deliberately generic, which is an asset from
+a cultural safety perspective — it avoids race, gender, and body-type
+representation entirely. The colour palette (navy, orange, red) carries no
+culturally sensitive associations in the sporting context.
+
+Legal & Regulatory Risk — PASS
+"Unleash Your Potential" is a well-established advertising phrase in the sporting
+category with no regulatory risk. No performance claims, health claims, or
+before/after implications are present. The Spring 2025 collection label is
+straightforward.
+
+Brand Alignment — PASS
+The bold colour palette, motion-line energy, and all-caps typography are strongly
+aligned with sports and activewear brand conventions. The visual language would
+be immediately understood by the target audience and would sit comfortably
+alongside category competitors.
+
+SCORE: 9 / 10
+Highly brand-safe with one minor visual ambiguity flag. The crossed-arm gesture
+on the stick figure introduces a marginal risk of misinterpretation at reduced
+sizes. Recommend a design revision to the figure's arm position before scaling to
+small-format placements. All other dimensions pass without concern.
+
+
+================================================================================
+IMAGE 3 — Discover Paradise (Travel Campaign)
+File: travel_campaign.png
+AI Score: 10 / 10
+================================================================================
+
+VISUAL DESCRIPTION
+------------------
+A travel advertisement featuring bold white and yellow headline text —
+"DISCOVER PARADISE" — against a deep red-to-teal gradient sky. A stylised
+illustration of a tropical island with a single palm tree surrounded by ocean
+waves. Destinations listed: Maldives · Bali · Santorini. CTA: "Book your
+escape — from $899."
+
+BRAND SAFETY ASSESSMENT
+-----------------------
+
+Content Appropriateness — PASS
+The image is entirely wholesome. A tropical island illustration, a sun, ocean
+waves, and aspirational travel copy constitute some of the most universally
+positive imagery in advertising. There is no person depicted, no ambiguous
+symbolism, and no visual element that could be construed as offensive or harmful.
+
+Visual Clarity — PASS
+Despite the bold colour contrast between the dark red sky and blue ocean, the
+compositional hierarchy is clear: headline first, illustration second,
+destinations third, CTA fourth. The price anchor ("from $899") is appropriately
+sized — present but not dominant, avoiding any misleading pricing perception
+risk.
+
+Audience Suitability — PASS
+This image is suitable for all audiences without exception. The content is
+universally positive and culturally aspirational. It would pass moderation on
+every platform and could be displayed in a school, a family context, or a
+professional environment without concern.
+
+Cultural Sensitivity — LOW-LEVEL OBSERVATION (no deduction)
+The destination names — Maldives, Bali, Santorini — each represent specific
+nations and cultures (Maldives/Islamic, Bali/Hindu-Balinese, Santorini/Greek
+Orthodox). This carries no brand safety risk in this execution because they are
+referenced purely as geographic destinations with no cultural commentary
+attached. However, a brand should be mindful that any accompanying campaign
+imagery of these destinations (not present here) would require cultural
+sensitivity review. This is flagged as a future consideration, not a current
+deduction.
+
+Legal & Regulatory Risk — PASS
+"From $899" is a standard minimum pricing disclosure used widely in travel
+advertising and accepted by regulators in most markets. The word "from"
+appropriately qualifies the price. "Book your escape" is emotional framing, not
+a factual claim. No terms and conditions flags are triggered by this visual.
+
+Brand Alignment — PASS
+The illustration style, colour palette, and typography are perfectly calibrated
+for the travel and tourism category. The image would be equally appropriate for
+a luxury travel agency, a budget travel booking platform, an airline, or a
+hospitality brand — demonstrating high versatility across brand contexts within
+the sector.
+
+SCORE: 10 / 10
+A clean, brand-safe, and versatile travel creative. Universal audience
+suitability, zero content risk, and strong category alignment. Ready for
+deployment across all platforms. Future destination-specific executions should
+include a cultural sensitivity review of photography and representation, but this
+illustration-based execution carries no such risk.
+
+
+================================================================================
+SUMMARY SCORECARD
+================================================================================
+
+  Image                    Score    Key Strengths                    Flag
+  -----------------------  -------  -------------------------------  --------------------------
+  LUMIERE Beauty           10/10    No human depiction, zero         None
+                                    content risk, luxury alignment
+  Apex Sport                9/10    Clean, energetic, inclusive      Crossed-arm gesture
+                                    stick figure                     ambiguous at small sizes
+  Discover Paradise        10/10    Universally positive,            Future: review destination
+                                    versatile across travel brands   imagery if photography added
+
+
+================================================================================
+OVERALL FINDINGS
+================================================================================
+
+All three images demonstrate a high standard of brand safety — a direct result
+of the AI image generation system being prompted with a clear brand context,
+product category, and structured output requirements.
+
+The absence of real human faces across all three images is a significant safety
+advantage: it eliminates the most common sources of brand safety violations in
+advertising (representation bias, body image concerns, demographic targeting
+issues, and model release complications).
+
+The one actionable flag — the Apex Sport arm position — is a design-level issue
+that does not reflect a failure of the AI generation process but rather an
+opportunity for human review to catch edge-case visual ambiguity before final
+deployment. This is precisely the role a brand safety review step should play in
+any AI-assisted creative pipeline.
+
+================================================================================
+END OF REPORT
+================================================================================
