@@ -1,0 +1,121 @@
+[
+  {
+    "filename": "beauty_product.png",
+    "alt_text": "A minimalist perfume advertisement featuring a square glass bottle labeled 'LUMIÈRE Parfum de Nuit' on a soft pink gradient background, with the brand name 'LUMIÈRE by Élise' in the top left, a decorative floral petal graphic in pink and yellow in the top right, and the tagline 'The scent of confidence. New — Eau de Parfum 50ml' at the bottom.",
+    "tags": [
+      "perfume",
+      "fragrance",
+      "product-shot",
+      "minimalist",
+      "pink",
+      "luxury",
+      "beauty",
+      "cosmetics",
+      "feminine",
+      "floral"
+    ],
+    "brand_safety_score": 10,
+    "use_cases": [
+      "Social media product launch campaign for a new fragrance line",
+      "Digital banner advertising for beauty and cosmetics e-commerce platforms",
+      "Email newsletter promotion targeting fragrance and luxury lifestyle audiences",
+      "Magazine-style display advertising for women's lifestyle publications",
+      "Retail promotional material for perfume boutiques or department store beauty counters"
+    ]
+  },
+  {
+    "filename": "coffee_brand.png",
+    "alt_text": "A minimalist digital advertisement for Volta Coffee featuring a stylized dark brown coffee mug with steam rising above it, set against a deep brown background, with the brand name 'VOLTA COFFEE' in gold and white text and the taglines 'Ethically Sourced. Perfectly Roasted.' and 'Single Origin — Ethiopia Yirgacheffe' in gold and light text.",
+    "tags": [
+      "coffee",
+      "minimalist",
+      "product-shot",
+      "dark-background",
+      "beverage",
+      "flat-design",
+      "single-origin",
+      "ethical-brand",
+      "warm-tones",
+      "food-and-drink"
+    ],
+    "brand_safety_score": 10,
+    "use_cases": [
+      "Social media advertising for specialty coffee brands",
+      "Digital display campaigns targeting ethically-conscious consumers",
+      "Email marketing for premium coffee subscription services",
+      "Website banner ads for artisan or single-origin coffee retailers",
+      "Content marketing promoting sustainable and ethically sourced food products"
+    ]
+  },
+  {
+    "filename": "sportswear_ad.png",
+    "alt_text": "A bold advertising graphic for 'Apex Sport' featuring a minimalist stick figure with a yellow circle head and orange crossed arms on a dark navy blue background, with dynamic red curved lines sweeping overhead and the tagline 'Unleash Your Potential' and 'New Collection — Spring 2025' in white and orange text.",
+    "tags": [
+      "sports",
+      "minimalist",
+      "graphic-design",
+      "activewear",
+      "bold-colors",
+      "motion-lines",
+      "stick-figure",
+      "spring-collection",
+      "brand-identity",
+      "energetic"
+    ],
+    "brand_safety_score": 9,
+    "use_cases": [
+      "Sports apparel brand campaign for Spring 2025 collection launch",
+      "Social media promotional banner for athletic wear or fitness gear",
+      "Digital display advertising targeting active lifestyle consumers",
+      "Email marketing header for a new sportswear product line",
+      "Youth-oriented sports brand awareness campaign"
+    ]
+  },
+  {
+    "filename": "tech_product.png",
+    "alt_text": "A minimalist product advertisement for the Nexus Pro 15 laptop featuring a flat-design illustration of an open laptop with a blue-themed screen UI, displayed against a light gray grid background with decorative blue circles in the upper right corner and bold text reading 'Power Without Compromise' with specs listed below.",
+    "tags": [
+      "tech",
+      "laptop",
+      "product-shot",
+      "flat-design",
+      "blue",
+      "minimalist",
+      "hardware",
+      "advertising",
+      "clean-layout"
+    ],
+    "brand_safety_score": 10,
+    "use_cases": [
+      "Technology product launch campaigns for laptops or computers",
+      "B2B software or productivity tool promotions targeting professionals",
+      "Back-to-school or student-focused electronics advertising",
+      "Digital display ads for e-commerce tech retail platforms",
+      "Corporate IT procurement or enterprise hardware marketing"
+    ]
+  },
+  {
+    "filename": "travel_campaign.png",
+    "alt_text": "A colorful travel advertisement featuring bold white and yellow text reading 'Discover Paradise' against a dark red sky, with a stylized illustration of a tropical island with a single palm tree surrounded by blue ocean waves, a bright yellow sun in the upper right corner, and destination names 'Maldives · Bali · Santorini' with a call-to-action 'Book your escape — from $899' in yellow text at the bottom.",
+    "tags": [
+      "travel",
+      "tropical",
+      "island",
+      "vacation",
+      "advertisement",
+      "minimalist-illustration",
+      "ocean",
+      "paradise",
+      "tourism",
+      "call-to-action"
+    ],
+    "brand_safety_score": 10,
+    "use_cases": [
+      "Travel agency promotional campaigns targeting leisure travelers",
+      "Social media display ads for vacation package deals",
+      "Email marketing campaigns for holiday booking platforms",
+      "Banner advertising for travel booking websites",
+      "Seasonal escape and getaway promotions for travel brands"
+    ]
+  }
+]

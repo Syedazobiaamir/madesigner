@@ -1,0 +1,7 @@
+anthropic==0.86.0
+streamlit==1.45.0
+sentence-transformers==3.4.1
+faiss-cpu==1.9.0
+pypdf==6.9.2
+reportlab==4.4.0
+numpy==2.2.4

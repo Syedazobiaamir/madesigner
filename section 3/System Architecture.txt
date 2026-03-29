@@ -1,0 +1,17 @@
+User Behavior Data (clicks, views, purchases)
+        ↓
+Data Collection Layer (Tracking API)
+        ↓
+Data Storage (Database / Data Warehouse)
+        ↓
+User Segmentation Model (AI/ML)
+        ↓
+Recommendation Engine
+        ↓
+Ad Personalization Engine
+        ↓
+Frontend (Website / App Ads)
+        ↓
+Feedback Loop (user interactions → model retraining)
+
+System uses both real-time data processing and batch training for accurate personalization.

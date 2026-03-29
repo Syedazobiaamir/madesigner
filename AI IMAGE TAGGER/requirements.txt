@@ -1,0 +1,2 @@
+anthropic==0.86.0
+Pillow==11.2.1

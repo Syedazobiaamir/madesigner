@@ -1,0 +1,16 @@
+Bug 1: Embeddings mismatch  
+Cause: Different embedding models used for indexing and querying  
+Fix: Use same embedding model for both  
+
+Bug 2: Vector store not properly initialized  
+Cause: Documents not loaded before querying  
+Fix: Load and store documents before creating retriever  
+
+Bug 3: Missing context in prompt  
+Cause: LLM not given retrieved documents  
+Fix: Use prompt template:
+"Use the following context to answer the question"
+
+Extra:
+Bug 4: Retriever not connected correctly  
+Fix: retriever = vectorstore.as_retriever()
